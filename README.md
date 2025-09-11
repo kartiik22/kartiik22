@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm [Your Name] — aka @smashicse
+# 👋 Hi there, I'm Kartik 
 
 🎯 Full Stack Developer | MERN Enthusiast | Building EdTech for ICSE Students  
 💻 Currently working on **SmashICSE** – an all-in-one learning platform for Class 11 & 12 (ICSE)  
