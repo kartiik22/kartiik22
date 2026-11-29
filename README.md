@@ -16,7 +16,7 @@
 🌱 Learning advanced backend patterns, DevOps & system design · 📚 Love problem-solving, open-source & real-world projects<br>
 📫 Reach me: [LinkedIn](https://linkedin.com/in/kartik-k-0b4892321) or [Email](mailto:kartikspics@gmail.com) · 💬 Ask me about MERN / React / Next.js / GenAI.<br>
 
-<br clear="both"/>
+
 
 <b>🛠 Tech Stack</b><br><br>
 Languages: <img src="https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat">&nbsp;
