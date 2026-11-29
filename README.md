@@ -3,7 +3,7 @@
 
 <!--- Adding Header Elements -->
 <p align="center">
-  <a href="https://github.com/kartiik22">Portfolio</a> -
+  <a href="https://kartik-portfolio-2026.vercel.app">Portfolio</a> -
   <a href="https://linkedin.com/in/kartik-k-0b4892321">LinkedIn</a> - 
   <a href="https://leetcode.com/u/kartiik22">LeetCode</a> -
   <a href="mailto:kartikspics@gmail.com">Contact me.</a> 
