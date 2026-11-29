@@ -1,12 +1,12 @@
 
 <h1 align="center"> Hi there, I'm <a href="https://linkedin.com/in/kartik-k-0b4892321">Kartik</a> </h1>
 
-<!--- Adding Header Elements -->
+<!-- Adding Header Elements -->
 <p align="center">
-  <a href="https://kartik-portfolio-2026.vercel.app">Portfolio</a> -
+  <a href="https://github.com/kartiik22">Portfolio</a> -
   <a href="https://linkedin.com/in/kartik-k-0b4892321">LinkedIn</a> - 
   <a href="https://leetcode.com/u/kartiik22">LeetCode</a> -
-  <a href="mailto:kartikspics@gmail.com">Contact me.</a> 
+  <a href="mailto:kartikspics@gmail.com">kartikspics@gmail.com</a> 
 </p>
 
 -----------------------------------------------------------
@@ -17,7 +17,7 @@
       🎯 Full Stack Developer | MERN Enthusiast | React Developer | GenAI Explorer <br>
       💻 Building modern, scalable web apps with **React, Node.js, Express & MongoDB** · 🤖 Exploring **GenAI, LangChain & LLMs**<br>
       🌱 Learning advanced backend patterns, DevOps & system design · 📚 Love problem-solving, open-source & real-world projects<br>
-      📫 Reach me: [LinkedIn](https://linkedin.com/in/kartik-k-0b4892321) or [Email](mailto:kartikspics@gmail.com) · 💬 Ask me about MERN / React / Next.js / GenAI.
+      📫 Reach me: [LinkedIn](https://linkedin.com/in/kartik-k-0b4892321) or [kartikspics@gmail.com](mailto:kartikspics@gmail.com) · 💬 Ask me about MERN / React / Next.js / GenAI.
     </td>
     <td align="right" valign="middle" style="border: none; width: 150px;">
       <img src="https://gist.githubusercontent.com/abhirampai/ce94b0b8345cd969d3cf997578487cdd/raw/hello.gif" width="140px">
@@ -299,7 +299,7 @@ Delivering code from local development to production with confidence:
   <a href="https://notbyai.fyi/#not-by-ai-mission">
     <img width="131" alt="Written-By-Human-Not-By-AI-Badge-black@2x" src="https://github.com/user-attachments/assets/847dd474-1d1d-462a-a115-d162e544f714" align="right" />
   </a>
-  Do you want to contact me for collaboration opportunities? ⟶ <a href="mailto:kartikspics@gmail.com">Contact Details</a><br>
+  Do you want to contact me for collaboration opportunities? ⟶ <a href="mailto:kartikspics@gmail.com"><b>kartikspics@gmail.com</b></a><br>
   <b>Show some ❤️ by starring some of the repositories!.</b>
 </p>
 <br clear="both" />
