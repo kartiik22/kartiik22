@@ -10,13 +10,20 @@
 </p>
 
 -----------------------------------------------------------
-👨🏻‍💻 **About Me**<img src="https://gist.githubusercontent.com/abhirampai/ce94b0b8345cd969d3cf997578487cdd/raw/hello.gif" width="200px" align="right"> 
-🎯 Full Stack Developer | MERN Enthusiast | React Developer | GenAI Explorer <br>
-💻 Building modern, scalable web apps with **React, Node.js, Express & MongoDB** · 🤖 Exploring **GenAI, LangChain & LLMs**<br>
-🌱 Learning advanced backend patterns, DevOps & system design · 📚 Love problem-solving, open-source & real-world projects<br>
-📫 Reach me: [LinkedIn](https://linkedin.com/in/kartik-k-0b4892321) or [Email](mailto:kartikspics@gmail.com) · 💬 Ask me about MERN / React / Next.js / GenAI.<br>
-
-<br clear="both"/>
+<table>
+  <tr>
+    <td valign="top" style="border: none;">
+      👨🏻‍💻 **About Me**<br>
+      🎯 Full Stack Developer | MERN Enthusiast | React Developer | GenAI Explorer <br>
+      💻 Building modern, scalable web apps with **React, Node.js, Express & MongoDB** · 🤖 Exploring **GenAI, LangChain & LLMs**<br>
+      🌱 Learning advanced backend patterns, DevOps & system design · 📚 Love problem-solving, open-source & real-world projects<br>
+      📫 Reach me: [LinkedIn](https://linkedin.com/in/kartik-k-0b4892321) or [Email](mailto:kartikspics@gmail.com) · 💬 Ask me about MERN / React / Next.js / GenAI.
+    </td>
+    <td align="right" valign="middle" style="border: none; width: 150px;">
+      <img src="https://gist.githubusercontent.com/abhirampai/ce94b0b8345cd969d3cf997578487cdd/raw/hello.gif" width="140px">
+    </td>
+  </tr>
+</table>
 
 <b>🛠 Tech Stack</b><br><br>
 Languages: <img src="https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white&style=flat">&nbsp;
